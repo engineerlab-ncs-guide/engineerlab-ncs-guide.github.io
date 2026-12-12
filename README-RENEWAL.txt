@@ -1,8 +1,7 @@
-엔지니어랩 공기업·NCS V4 (2026-12-12)
-기존 GitHub Pages 저장소에 압축 내부 파일을 폴더 구조 그대로 병합/덮어쓰기 하세요. V1~V3의 선행 적용은 필요하지 않습니다.
-기존 assets/css/style.css, assets/images/logo.png, favicon.png, apple-touch-icon.png, 소유확인 파일 및 기존 자산은 삭제하지 마세요. 이 패키지는 기존 사이트용 업데이트이며 전체 저장소 백업이 아닙니다.
-HTML 24개: 메인 1, 강좌 5, 학습 가이드 10, 기업별 가이드 6, 쿠폰/사이트 소개 2.
-외부 제휴 링크: /coupon/#coupon-claim 한 곳, 정확한 앵커텍스트, sponsored 속성. 쿠폰 금액/대상은 현재 발급 화면에서 확인. 기존 장문 광고 이미지와 구형 비교 썸네일 메타는 제거했습니다. 신규 이미지 제작은 포함되지 않습니다.
-배포 후 메인 및 하위 URL의 표시, 쿠폰 실제 이동, 모바일 화면, 기존 이미지 및 소유확인 파일을 직접 확인하세요.
-네이버 서치어드바이저: sitemap.xml 및 rss.xml 제출, 메인 및 주요 신규 URL 수집 요청. 순위 보장 없음.
-검수: HTML H1/Title/Description/Canonical, JSON-LD 파싱, 내부 URL 및 앵커, 모든 페이지 탐색 가능, 사이트맵 24개, RSS 15개, 외부 제휴 링크 1개. 실제 배포 및 브라우저 화면 검수는 미실시.
+엔지니어랩 공기업·NCS V5 업데이트 패키지
+기존 GitHub 저장소의 파일과 폴더에 덮어쓰세요. V1~V4를 별도로 적용할 필요는 없습니다.
+기존 assets/css/style.css, assets/images/logo.png, favicon.png, apple-touch-icon.png, 소유확인 파일은 삭제하지 마세요.
+24개 HTML, 각 페이지별 1200×1200 WebP 썸네일 24개, CSS, sitemap.xml, RSS, robots.txt, manifest 포함.
+제휴 링크는 /coupon/#coupon-claim에 한 번만 삽입되어 있습니다.
+쿠폰 적용 대상은 프리패스와 2027 올패스 두 강좌이며 다른 두 강좌는 비교 정보로 유지합니다.
+현재 쿠폰 금액은 확인되지 않아 표기하지 않았습니다.

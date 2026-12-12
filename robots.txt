@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://engineerlab-ncs-guide.github.io/sitemap.xml
